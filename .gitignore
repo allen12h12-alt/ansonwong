@@ -1,0 +1,9 @@
+# 系统与编辑器
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# 交付文档与压缩包不纳入仓库
+*.zip
