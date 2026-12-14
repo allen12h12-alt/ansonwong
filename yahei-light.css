@@ -1,0 +1,40 @@
+/* Only CJK glyphs use this face. A single Light cut serves every requested
+   weight, including strong labels, without synthesizing a heavier Chinese font. */
+@font-face {
+  font-family: "Microsoft YaHei Light";
+  src: local("Microsoft YaHei Light"), local("MicrosoftYaHeiLight"), local("微软雅黑 Light"),
+       local("PingFangSC-Light"), local("PingFang SC Light"),
+       local("NotoSansCJKsc-Light"), local("Noto Sans CJK SC Light"),
+       local("NotoSansSC-Light"), local("SourceHanSansSC-Light");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+2014, U+2018-2019, U+201C-201D, U+2026, U+2E80-2FFF,
+                 U+3000-303F, U+3100-312F, U+31A0-31BF, U+31C0-31EF,
+                 U+3200-33FF, U+3400-4DBF, U+4E00-9FFF, U+F900-FAFF,
+                 U+FE10-FE1F, U+FE30-FE4F, U+FF01-FF60, U+FFE0-FFE6,
+                 U+20000-2FFFF, U+30000-323AF;
+}
+
+:root {
+  --zh-light: "Microsoft YaHei Light";
+  --zh-system: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+  --sans: var(--zh-light), Arial, var(--zh-system);
+  --serif: var(--zh-light), Georgia, "Times New Roman", var(--zh-system);
+}
+
+/* Portfolio copy, including dynamically created project captions. */
+.zh, .about h2 .zh { font-weight: 300; }
+
+/* Storefront, checkout and product editor. Keep the existing Latin faces. */
+body[data-page], .reference-label { font-family: var(--sans); }
+body[data-page] h1, .brand strong, .empty-mark, .detail-price,
+.department span, .catalog-head h2, .product-card h3,
+html[lang=zh-CN] .shop-intro h1 { font-family: var(--serif); }
+html[lang=zh-CN] body[data-page],
+html[lang=zh-CN] body[data-page] :is(h1, h2, h3, .department span, .reference-label) {
+  font-weight: 300;
+}
+input::file-selector-button, select option, textarea::placeholder, input::placeholder {
+  font: inherit;
+}
