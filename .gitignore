@@ -7,3 +7,25 @@ Desktop.ini
 
 # 交付文档与压缩包不纳入仓库
 *.zip
+
+# 私密配置和独立商城
+.env
+.env.*
+.dev.vars*
+*.key
+*.p12
+*.pfx
+*.pem
+*.sqlite*
+*.tar
+*.tar.gz
+*.xlsx
+*.xls
+/.openai/
+/.wrangler/
+/.sites-runtime/
+/node_modules/
+/dist/
+/shop/
+/collections/
+/manage.html
