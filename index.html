@@ -16,6 +16,23 @@
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23171b19'/%3E%3Ctext x='32' y='45' text-anchor='middle' font-size='42' fill='white' font-family='Georgia'%3EU%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="yahei-light.css">
+<style id="guide-style">
+.hero .hero-actions #guide-entry{color:#1b201c;background:#fff;border-color:white}
+.hero .hero-actions .shop-button{color:white;border:0;background:none;padding:10px 4px;gap:6px}
+.hero .hero-actions .shop-button:hover{text-decoration:underline;text-underline-offset:5px}
+.hero-actions .shop-button[aria-busy=true]{opacity:.78}
+@media(max-width:640px){
+ .hero .hero-actions{gap:8px}
+ .hero .hero-actions .light-button:not(.shop-button){padding:11px 13px}
+ .hero .hero-actions .shop-button{padding:10px 2px;letter-spacing:0}
+ .hero .hero-actions .shop-button svg{width:17px}
+ .english-mode .hero .hero-actions .light-button{font-size:14px}
+ .english-mode .hero .hero-actions .shop-button{flex-basis:100%;justify-content:start;min-height:40px;padding:5px 0}
+ .english-mode .mobile-dock{padding-inline:5px}
+ .english-mode .mobile-dock a,.english-mode .mobile-dock button{padding-inline:2px;font-size:13px}
+}
+@media(max-width:349px){.hero .hero-actions .shop-button{flex-basis:100%;justify-content:start;min-height:40px;padding:5px 0}}
+</style>
 </head>
 <body>
   <a class="skip" href="#works">跳至作品 Skip to works</a>
@@ -33,7 +50,7 @@
         <p class="eyebrow">ARCHITECTURE · INTERIORS · LIFE</p>
         <h1 id="hero-title">Spaces for<br>a life <em>well lived.</em></h1>
         <p class="hero-zh zh">让空间，回归生活。</p>
-        <div class="hero-actions"><a class="light-button" href="#works"><span class="zh">探索作品</span><span class="en-only">Explore the works</span></a><a class="light-button shop-button" href="https://anson-selected-works-portfolio.allen12h12.chatgpt.site/shop"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 4h2l2.4 11h11.2l2-8H6"/><circle cx="9" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg><span class="zh">商城购买</span><span class="en-only">Shop the collection</span></a></div>
+        <div class="hero-actions"><a class="light-button" href="#works"><span class="zh">探索作品</span><span class="en-only">Explore the works</span></a><a id="guide-entry" class="light-button" href="furniture.html"><span class="zh">家具图鉴</span><span class="en-only">Furniture</span></a><a class="light-button shop-button" href="https://anson-selected-works-portfolio.allen12h12.chatgpt.site/shop"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 4h2l2.4 11h11.2l2-8H6"/><circle cx="9" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg><span class="zh">商城购买</span><span class="en-only">Shop the collection</span></a></div>
       </div>
       <div class="hero-bottom"><span>UNIQUE SPACES. HUMAN STORIES.</span><span>PRIVATE · COMMERCIAL · RENEWAL</span></div>
     </section>
@@ -66,7 +83,7 @@
 
     <section class="contact" id="contact"><div class="section-wrap"><p class="section-label">LET’S START A CONVERSATION</p><h2><span class="zh">从一个想法开始。</span><span class="en-only">It starts with an idea.</span></h2><p class="english">Your life. Your vision. A space that brings them together.</p><div class="contact-actions"><button class="light-button" id="contact-open"><span class="zh">联系 Anson</span><span class="en-only">Contact Anson</span></button><button class="text-button" id="share-open"><span class="zh">分享作品集</span><span class="en-only">Share portfolio</span></button></div><div class="footer"><a href="#top" class="footer-brand">UNICO</a><span>ANSON WONG · SELECTED WORKS 2026</span><a href="#top"><span class="zh">回到顶部</span><span class="en-only">Back to top</span></a></div></div></section>
   </main>
-  <nav class="mobile-dock" aria-label="移动导航"><a href="#works"><span class="zh">作品</span><span class="en-only">Works</span></a><a href="#about"><span class="zh">关于</span><span class="en-only">About</span></a><a href="#contact"><span class="zh">联系</span><span class="en-only">Contact</span></a><button id="share-mobile"><span class="zh">分享</span><span class="en-only">Share</span></button></nav>
+  <nav class="mobile-dock" aria-label="移动导航"><a href="#works"><span class="zh">作品</span><span class="en-only">Works</span></a><a href="#about"><span class="zh">关于</span><span class="en-only">About</span></a><a href="#contact"><span class="zh">联系</span><span class="en-only">Contact</span></a><a href="furniture.html" class="guide-nav"><span class="zh">家具</span><span class="en-only">Furniture</span></a><button id="share-mobile"><span class="zh">分享</span><span class="en-only">Share</span></button></nav>
 
   <div class="modal" id="project-modal" hidden role="dialog" aria-modal="true" aria-labelledby="detail-title"><div class="modal-panel"><div class="modal-top"><span id="detail-category"></span><button class="close-button" data-close aria-label="关闭 Close">×</button></div><div class="gallery"><img id="detail-image" alt=""><div class="gallery-controls"><button id="previous-image"><span class="zh">上一张</span><span class="en-only">Previous</span></button><span id="image-count" aria-live="polite"></span><button id="next-image"><span class="zh">下一张</span><span class="en-only">Next</span></button></div></div><div class="detail-info"><div><p class="section-label" id="detail-source"></p><h2 id="detail-title"></h2></div><div><p id="detail-zh" class="zh"></p><p id="detail-en" class="english"></p></div></div><div id="thumbnails" class="thumbnails" aria-label="项目图片"></div></div></div>
   <div class="modal compact" id="share-modal" hidden role="dialog" aria-modal="true" aria-labelledby="share-title"><div class="modal-panel"><button class="close-button" data-close aria-label="关闭 Close">×</button><p class="section-label">PASS IT ON</p><h2 id="share-title"><span class="zh">分享空间灵感</span><span class="en-only">Share the inspiration.</span></h2><p class="zh">在微信中打开时，点击右上角「···」，选择发送给朋友或分享到朋友圈。</p><p class="english">In WeChat, use the top-right menu to send this portfolio to a friend or share to Moments.</p><button class="dark-button" id="copy-link"><span class="zh">复制当前链接</span><span class="en-only">Copy link</span></button><p class="inline-status" id="share-status" aria-live="polite"></p></div></div>
@@ -74,5 +91,38 @@
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <noscript><div class="noscript">请启用 JavaScript 以浏览项目图片和双语介绍。Please enable JavaScript to explore the portfolio.</div></noscript>
   <script src="data.js"></script><script src="app.js"></script>
+<script id="guide-entry-script">
+(function(){
+ var shop=document.querySelector('.hero-actions .shop-button'), busy=false;
+ function isEnglish(){return document.documentElement.lang==='en'}
+ function updateLinks(){
+   var url='furniture.html'+(isEnglish()?'?lang=en':'');
+   document.querySelectorAll('#guide-entry,.guide-nav').forEach(function(a){a.href=url});
+ }
+ document.getElementById('language').addEventListener('click',updateLinks);
+ updateLinks();
+ if(!shop || !/^https:/.test(shop.href))return;
+ shop.addEventListener('click',function(e){
+   if(e.defaultPrevented||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button>0)return;
+   e.preventDefault();
+   if(busy)return;
+   busy=true;
+   var probe=new Image(),timer,done=false,label=shop.querySelector(isEnglish()?'.en-only':'.zh'),old=label.textContent;
+   function finish(ok){
+     if(done)return;
+     done=true;clearTimeout(timer);probe.onload=probe.onerror=null;
+     shop.removeAttribute('aria-busy');label.textContent=old;busy=false;
+     location.assign(ok?shop.href:'furniture.html?offline=1'+(isEnglish()?'&lang=en':''));
+   }
+   label.textContent=isEnglish()?'Connecting…':'连接中…';shop.setAttribute('aria-busy','true');
+   probe.referrerPolicy='no-referrer';
+   probe.onload=function(){finish(true)};
+   probe.onerror=function(){finish(false)};
+   timer=setTimeout(function(){finish(false)},3600);
+   probe.src=shop.origin+'/collections/croft/topanga-lounge-chair-1-sm.webp?t='+Date.now();
+   window.addEventListener('pagehide',function(){if(!done){done=true;clearTimeout(timer);probe.onload=probe.onerror=null;busy=false;label.textContent=old;shop.removeAttribute('aria-busy')}},{once:true});
+ });
+})();
+</script>
 </body>
 </html>
