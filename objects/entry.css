@@ -1,0 +1,17 @@
+.hero .objects-link{min-height:46px;display:inline-flex;align-items:center;gap:11px;padding:6px 1px;margin-left:10px;line-height:1.5;color:white;font-size:14px;letter-spacing:.06em;text-shadow:0 1px 5px #171b1980}
+.objects-link>span{border-bottom:1px solid #ffffff90;padding-block:4px}
+.objects-link svg{width:18px;height:18px;transition:transform .25s}
+.objects-link:hover svg{transform:translateX(3px)}
+@media(max-width:675px){
+  .hero-actions{row-gap:9px}
+  .hero .objects-link{margin-left:0;flex-basis:100%;width:max-content;min-height:41px;font-size:14px;align-self:flex-start;padding:0}
+  .hero .hero-actions .light-button{padding-inline:16px}
+  .hero .hero-actions .shop-button{gap:7px}
+  .english-mode .hero-actions{column-gap:9px}
+  .english-mode .hero .hero-actions .light-button{font-size:13px;padding-inline:11px;letter-spacing:0}
+}
+@media(max-width:363px){
+  .hero .hero-actions .light-button{padding-inline:12px}
+  .english-mode .hero .hero-actions .light-button{padding-inline:7px;font-size:12px}
+  .english-mode .shop-button svg{display:none}
+}

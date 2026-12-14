@@ -9,8 +9,10 @@ index.html            页面结构
 style.css             版式与响应式布局
 yahei-light.css       中文字形与系统字体回退
 app.js                交互（筛选、双语切换、图库、分享）
-data.js               全部作品文案与图片路径（唯一需要改的内容文件）
+data.js               空间项目文案与图片路径
 assets/               图片资源（webp + 肖像 png）
+objects.html          家具与器皿的中英文介绍、类别与照片顺序
+objects/              展示页图片、样式与脚本
 .nojekyll             关闭 GitHub Pages 的 Jekyll 处理
 ```
 
@@ -51,3 +53,9 @@ git push
 首页首图和人物照在 HTML 中直接引用。更换文件名时请同步修改 index.html 里的 hero-image、portrait 和 data.js 里的 hero、portrait，以免浏览器先下载旧图。
 只提交公开作品、文案与样式。保留 .nojekyll，不要把独立商城部署包解压到本仓库。原商城入口是 index.html 中的 shop-button 外链。
 发布来源为 main 分支根目录。推送后进入 Actions 查看 Pages 任务是否成功。验证首页的中英文切换、项目图集、人物照和商城外链。商城代码与定价由独立网站维护。
+
+## 家具与器皿
+
+[展示页](https://allen12h12-alt.github.io/ansonwong/objects.html)随作品集发布。编辑 objects.html 中对应的 article 卡片可更新中英文介绍。照片放在 objects/images/ 中，按展示顺序填写 data-photos 文件名，并同步首张图片的链接与封面。沿用唯一的 data-key 可保留单件作品分享链接。新增作品时同步更新页面总数与简介。
+
+提交 objects.html 和新增图片到 main 后，GitHub Pages 自动更新。此页独立展示图片及介绍，不从商城同步内容。
